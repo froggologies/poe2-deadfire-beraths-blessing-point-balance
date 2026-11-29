@@ -1,4 +1,4 @@
-<h1 align="center">Berath's Blessing: Point Balance - 174 Points</h1>
+<h1 align="center">Berath's Blessing: Point Balance - 339 Points</h1>
 
 ![Header](./nexus-header.png)
 
