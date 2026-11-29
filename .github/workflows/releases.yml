@@ -4,22 +4,22 @@ on:
   workflow_dispatch:
     inputs:
       tag_name:
-        description: 'Release tag (e.g. v1.1.0)'
+        description: "Release tag (e.g. v1.1.0)"
         required: true
         type: string
-        default: 'v1.1.0'
+        default: "v1.1.0"
       release_name:
-        description: 'Release title (defaults to tag name if empty)'
+        description: "Release title (defaults to tag name if empty)"
         required: false
         type: string
-        default: ''
+        default: ""
       draft:
-        description: 'Create as draft'
+        description: "Create as draft"
         required: false
         type: boolean
         default: false
       prerelease:
-        description: 'Create as prerelease'
+        description: "Create as prerelease"
         required: false
         type: boolean
         default: false
@@ -36,14 +36,26 @@ jobs:
       - name: Checkout branch 174
         uses: actions/checkout@v4
         with:
-          ref: '174'
-          path: 'src-174'
+          ref: "174"
+          path: "src-174"
 
       - name: Checkout branch 229
         uses: actions/checkout@v4
         with:
-          ref: '229'
-          path: 'src-229'
+          ref: "229"
+          path: "src-229"
+
+      - name: Checkout branch 284
+        uses: actions/checkout@v4
+        with:
+          ref: "284"
+          path: "src-284"
+
+      - name: Checkout branch 339
+        uses: actions/checkout@v4
+        with:
+          ref: "339"
+          path: "src-339"
 
       - name: Package branch 174
         run: |
@@ -55,15 +67,27 @@ jobs:
           cd src-229
           zip -r ../beraths-blessing-point-balance-229.zip design manifest.json README.md steam-thumb.jpg thumb.png
 
+      - name: Package branch 284
+        run: |
+          cd src-284
+          zip -r ../beraths-blessing-point-balance-284.zip design manifest.json README.md steam-thumb.jpg thumb.png
+
+      - name: Package branch 339
+        run: |
+          cd src-339
+          zip -r ../beraths-blessing-point-balance-339.zip design manifest.json README.md steam-thumb.jpg thumb.png
+
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ inputs.tag_name }}
           name: ${{ inputs.release_name != '' && inputs.release_name || inputs.tag_name }}
-          target_commitish: '174'
+          target_commitish: "174"
           draft: ${{ inputs.draft }}
           prerelease: ${{ inputs.prerelease }}
           files: |
             beraths-blessing-point-balance-174.zip
             beraths-blessing-point-balance-229.zip
+            beraths-blessing-point-balance-284.zip
+            beraths-blessing-point-balance-339.zip
           generate_release_notes: true
