@@ -1,0 +1,59 @@
+{
+  "GameDataObjects": [
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "LAX02Complete3Realms",
+      "ID": "c87d6b5b-bd15-4c47-bed1-ab5c93359b60",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 3
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "LAX02EnterTheBeyond",
+      "ID": "09fa73a6-60ec-4f74-8943-7d00273ef5e7",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 1
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "LAX02EscapeWhiteVoid",
+      "ID": "21a6edcd-c5dc-44e2-8adf-fa7b21405086",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 6
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "LAX02KillDracolich1",
+      "ID": "821dee0b-8bcf-44e1-91db-bce2c068cf83",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 1
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "LAX02KillDracolich2",
+      "ID": "73fbb8dc-3b42-43d6-bdca-41a38c0832c0",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 4
+        }
+      ]
+    }
+  ]
+}

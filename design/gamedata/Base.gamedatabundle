@@ -1,0 +1,411 @@
+{
+  "GameDataObjects": [
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "AssignAllCrewToShip",
+      "ID": "d31903b5-27a9-4819-9af2-54c38be0daf1",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 3
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "BerkanasFollyQuest",
+      "ID": "90991f3a-6ddc-464e-b49e-f5dbee84e4c9",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 4
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "BlowtheManDownQuest",
+      "ID": "12c51d64-39e7-48bf-92b9-2f3e2bb6e6ac",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 3
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "BuildAllShipUpgrades",
+      "ID": "aa5d371e-d421-4cfc-ba27-4097fac456fe",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 3
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "BuildFirstShipUpgrade",
+      "ID": "259c4d76-53d6-4fc9-90f5-ae51ab6f77ea",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 2
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "CompleteAct1",
+      "ID": "65688445-d218-46a1-ab5f-dc01900ddc88",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 3
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "CompleteAct2",
+      "ID": "67c54af9-6c81-4188-a680-7e95c404588c",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 4
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "CompleteAct3",
+      "ID": "8a6b9cbe-433c-4a43-9184-db43d1772162",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 4
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "CompleteAct4",
+      "ID": "f6e63efe-7397-440a-91fc-0f02ae3196bc",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 7
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "CompleteHuanaFaction",
+      "ID": "42726287-32e2-4a0a-80c4-4874f6fd7e87",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 5
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "CompletePrincipiFaction",
+      "ID": "c3fdf17d-e265-4805-9a17-96e4d690092f",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 5
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "CompleteRDCFaction",
+      "ID": "5a90ca49-d38e-467e-a42d-7db8a0e12e70",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 5
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "CompleteVTCFaction",
+      "ID": "787da79c-620b-46bc-a765-1aa002fb0565",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 5
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "CraftFiveBombs",
+      "ID": "fe1437d5-76ea-4707-ab3b-ff4f2024dfc9",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 1
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "CraftFivePotions",
+      "ID": "71b58975-0873-4caa-85b3-2b13c8599989",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 1
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "CraftThreeScrolls",
+      "ID": "af8ce36e-3762-44d5-b94b-60e0b8641d43",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 2
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "EnchantFiveItems",
+      "ID": "5e05d75b-3f95-48c8-ad49-d31c76415106",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 3
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "FindEachShipType",
+      "ID": "d38ad811-e086-4eb2-8d4c-9132934748da",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 6
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "FirstCaptainRank",
+      "ID": "a477253e-8106-4d93-9ff1-60d90f9eec05",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 3
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "GainMaxLevel",
+      "ID": "0d4de0ec-0cea-44cc-b64d-30eb33ccf53f",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 7
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "InfamousCaptain",
+      "ID": "736fe97f-3cb5-46eb-87cc-98bcc3e65828",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 3
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "Kill15bounties",
+      "ID": "5f2060f2-042b-4ad9-8c5c-56d7bbad62e9",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 6
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "KillTwoDragons",
+      "ID": "7841778e-23b6-4921-bb0d-a58b6655a107",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 7
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "MakeAdventurer",
+      "ID": "78c8599a-d902-456c-9065-8b6815c62069",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 1
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "Mastercaptainrank",
+      "ID": "3f546a8d-0328-476e-9cd7-eb4f95dd028a",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 4
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "MaxPositiveRepWithCompanion",
+      "ID": "eda760b9-0a9a-4793-a9f4-04ff2924da78",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 3
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "MinPositiveRepWithCompanion",
+      "ID": "5e34099e-7efc-4ec3-8e6f-79971167a52f",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 3
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "NameAllIslands",
+      "ID": "07be64dd-f153-48fd-892e-a024836f78df",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 6
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "NameFirstIsland",
+      "ID": "9fb1ed24-6529-4f66-a9da-7a58f81f68c1",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 2
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "NemnokTheDevourerQuest",
+      "ID": "e1c86b23-8022-41a6-9f45-d540efa183f0",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 3
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "PlaceFiveTraps",
+      "ID": "527c1d86-aa45-464a-9624-1bb21bb26bfe",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 1
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "ReachNeketaka",
+      "ID": "4e993326-e1ea-4676-898f-d94fe1f6c531",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 1
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "RecruitAllCompanions",
+      "ID": "693782a1-9042-4332-bfea-a030775a1def",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 3
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "RecruitAllSidekicks",
+      "ID": "b426462b-3d7e-4b4a-83e7-78ffbaca4869",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 3
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "Sailtoallports",
+      "ID": "56c50037-111d-487e-b3bf-440e8e86717b",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 3
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "TheMerryDeadQuest",
+      "ID": "b058204f-43ff-4c97-b6a5-2f83eda8d484",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 3
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "UnlockSoulboundItem",
+      "ID": "f8510bdd-f57e-4541-bdd3-5f968e41e347",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 3
+        }
+      ]
+    }
+  ]
+}

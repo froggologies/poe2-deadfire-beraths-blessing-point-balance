@@ -1,0 +1,70 @@
+{
+  "GameDataObjects": [
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "LAX01BecomeChampion",
+      "ID": "8fd402e6-6c4c-4ece-8cb9-154b8c8449c4",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 4
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "LAX01BecomeContender",
+      "ID": "fca98431-2940-43e4-ade6-f362b01dc206",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 1
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "LAX01CollectArtifacts",
+      "ID": "b3e40f40-a65f-47b7-a60d-db9638b5f35e",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 3
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "LAX01KillBeastOfOmen",
+      "ID": "a1443bf5-2ee1-4c7f-8fc4-e686bd556f32",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 3
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "LAX01RepairFlowOfSouls",
+      "ID": "1e10a751-bf46-40e3-8a0b-e39b75abbf42",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 2
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "LAX01SeekerSlayerSurvivor",
+      "ID": "50ad9103-513b-4e25-aba7-bf262599efdf",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 2
+        }
+      ]
+    }
+  ]
+}

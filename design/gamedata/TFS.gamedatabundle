@@ -1,0 +1,81 @@
+{
+  "GameDataObjects": [
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "LAX03CollectWeyc",
+      "ID": "edccfe9d-d4c3-42e4-abfa-3c6f5d6782ab",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 2
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "LAX03CompleteArchives",
+      "ID": "dc772af9-e933-4aaf-91ab-6d0968b48483",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 1
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "LAX03CompleteCollections",
+      "ID": "942b3090-774b-4388-9815-9c2cf98d6ff2",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 1
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "LAX03CreatePet",
+      "ID": "d7f57022-60ac-4f92-9e5c-ef19e1ecd465",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 1
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "LAX03DefeatOracle",
+      "ID": "619c1688-c9a3-4024-83f2-a8dbaa65a041",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 4
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "LAX03ImpSpray",
+      "ID": "ceb51a14-0530-4c35-88f9-3b8ad6f33e5c",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 2
+        }
+      ]
+    },
+    {
+      "$type": "Game.GameData.AchievementGameData, Assembly-CSharp",
+      "DebugName": "LAX03OpenAllCages",
+      "ID": "2e1111ab-4364-49aa-90f8-91022df2057d",
+      "Components": [
+        {
+          "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
+          "NewGameBonusPoints": 2
+        }
+      ]
+    }
+  ]
+}
