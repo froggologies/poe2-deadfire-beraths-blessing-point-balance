@@ -1,4 +1,4 @@
-<h1 align="center">Berath's Blessing: Point Balance</h1>
+<h1 align="center">Berath's Blessing: Point Balance - 229 Points</h1>
 
 ![Header](./nexus-header.png)
 
@@ -12,7 +12,7 @@ Berath's Blessings require points earned by completing in-game achievements. How
 
 ### Current Configuration
 
-- **174 Points (Balanced):** Matches the total cost of all available blessings, allowing players to unlock everything by completing all achievements.
+- **229 Points (+1):** Adds 1 bonus point per achievement beyond the total cost of all available blessings, providing extra points for flexibility.
 
 ### Other Configurations
 

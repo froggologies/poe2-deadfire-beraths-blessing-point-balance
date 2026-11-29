@@ -1,6 +1,6 @@
 {
   "Title": {
-    "en": "Berath's Blessing: Point Balance - 174 Points"
+    "en": "Berath's Blessing: Point Balance - 229 Points"
   },
   "ModVersion": "1.1",
   "Url": "https://www.nexusmods.com/pillarsofeternity2/mods/792",
@@ -9,10 +9,10 @@
     "Max": "5.1.0"
   },
   "Description": {
-    "en": "Rebalances achievement points to 174, matching total Berath's Blessing costs."
+    "en": "Rebalances achievement points to 229, providing 1 bonus point per achievement beyond the total Berath's Blessing costs."
   },
   "ContentType": 0,
-  "SteamItemID": 3847907791,
+  "SteamItemID": 3847986126,
   "Author": "Froggologies",
   "DefaultVisibility": 2
 }
