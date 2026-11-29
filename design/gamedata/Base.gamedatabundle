@@ -7,7 +7,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 3
+          "NewGameBonusPoints": 5
         }
       ]
     },
@@ -18,7 +18,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 4
+          "NewGameBonusPoints": 6
         }
       ]
     },
@@ -29,7 +29,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 3
+          "NewGameBonusPoints": 5
         }
       ]
     },
@@ -40,7 +40,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 3
+          "NewGameBonusPoints": 5
         }
       ]
     },
@@ -51,7 +51,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 2
+          "NewGameBonusPoints": 4
         }
       ]
     },
@@ -62,7 +62,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 3
+          "NewGameBonusPoints": 5
         }
       ]
     },
@@ -73,7 +73,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 4
+          "NewGameBonusPoints": 6
         }
       ]
     },
@@ -84,7 +84,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 4
+          "NewGameBonusPoints": 6
         }
       ]
     },
@@ -95,7 +95,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 7
+          "NewGameBonusPoints": 9
         }
       ]
     },
@@ -106,7 +106,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 5
+          "NewGameBonusPoints": 7
         }
       ]
     },
@@ -117,7 +117,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 5
+          "NewGameBonusPoints": 7
         }
       ]
     },
@@ -128,7 +128,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 5
+          "NewGameBonusPoints": 7
         }
       ]
     },
@@ -139,7 +139,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 5
+          "NewGameBonusPoints": 7
         }
       ]
     },
@@ -150,7 +150,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 1
+          "NewGameBonusPoints": 3
         }
       ]
     },
@@ -161,7 +161,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 1
+          "NewGameBonusPoints": 3
         }
       ]
     },
@@ -172,7 +172,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 2
+          "NewGameBonusPoints": 4
         }
       ]
     },
@@ -183,7 +183,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 3
+          "NewGameBonusPoints": 5
         }
       ]
     },
@@ -194,7 +194,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 6
+          "NewGameBonusPoints": 8
         }
       ]
     },
@@ -205,7 +205,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 3
+          "NewGameBonusPoints": 5
         }
       ]
     },
@@ -216,7 +216,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 7
+          "NewGameBonusPoints": 9
         }
       ]
     },
@@ -227,7 +227,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 3
+          "NewGameBonusPoints": 5
         }
       ]
     },
@@ -238,7 +238,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 6
+          "NewGameBonusPoints": 8
         }
       ]
     },
@@ -249,7 +249,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 7
+          "NewGameBonusPoints": 9
         }
       ]
     },
@@ -260,7 +260,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 1
+          "NewGameBonusPoints": 3
         }
       ]
     },
@@ -271,7 +271,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 4
+          "NewGameBonusPoints": 6
         }
       ]
     },
@@ -282,7 +282,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 3
+          "NewGameBonusPoints": 5
         }
       ]
     },
@@ -293,7 +293,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 3
+          "NewGameBonusPoints": 5
         }
       ]
     },
@@ -304,7 +304,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 6
+          "NewGameBonusPoints": 8
         }
       ]
     },
@@ -315,7 +315,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 2
+          "NewGameBonusPoints": 4
         }
       ]
     },
@@ -326,7 +326,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 3
+          "NewGameBonusPoints": 5
         }
       ]
     },
@@ -337,7 +337,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 1
+          "NewGameBonusPoints": 3
         }
       ]
     },
@@ -348,7 +348,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 1
+          "NewGameBonusPoints": 3
         }
       ]
     },
@@ -359,7 +359,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 3
+          "NewGameBonusPoints": 5
         }
       ]
     },
@@ -370,7 +370,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 3
+          "NewGameBonusPoints": 5
         }
       ]
     },
@@ -381,7 +381,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 3
+          "NewGameBonusPoints": 5
         }
       ]
     },
@@ -392,7 +392,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 3
+          "NewGameBonusPoints": 5
         }
       ]
     },
@@ -403,7 +403,7 @@
       "Components": [
         {
           "$type": "Game.GameData.ChallengeComponent, Assembly-CSharp",
-          "NewGameBonusPoints": 3
+          "NewGameBonusPoints": 5
         }
       ]
     }
