@@ -1,36 +1,69 @@
-# This is a basic workflow to help you get started with Actions
+name: Deploy Release
 
-name: CI
-
-# Controls when the workflow will run
 on:
-  # Triggers the workflow on push or pull request events but only for the "174" branch
-  push:
-    branches: [ "174" ]
-  pull_request:
-    branches: [ "174" ]
-
-  # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
+    inputs:
+      tag_name:
+        description: 'Release tag (e.g. v1.1.0)'
+        required: true
+        type: string
+        default: 'v1.1.0'
+      release_name:
+        description: 'Release title (defaults to tag name if empty)'
+        required: false
+        type: string
+        default: ''
+      draft:
+        description: 'Create as draft'
+        required: false
+        type: boolean
+        default: false
+      prerelease:
+        description: 'Create as prerelease'
+        required: false
+        type: boolean
+        default: false
 
-# A workflow run is made up of one or more jobs that can run sequentially or in parallel
+permissions:
+  contents: write
+
 jobs:
-  # This workflow contains a single job called "build"
-  build:
-    # The type of runner that the job will run on
+  release:
+    name: Build & Publish Release
     runs-on: ubuntu-latest
 
-    # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
-      # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
-      - uses: actions/checkout@v4
+      - name: Checkout branch 174
+        uses: actions/checkout@v4
+        with:
+          ref: '174'
+          path: 'src-174'
 
-      # Runs a single command using the runners shell
-      - name: Run a one-line script
-        run: echo Hello, world!
+      - name: Checkout branch 229
+        uses: actions/checkout@v4
+        with:
+          ref: '229'
+          path: 'src-229'
 
-      # Runs a set of commands using the runners shell
-      - name: Run a multi-line script
+      - name: Package branch 174
         run: |
-          echo Add other actions to build,
-          echo test, and deploy your project.
+          cd src-174
+          zip -r ../beraths-blessing-point-balance-174.zip design manifest.json README.md steam-thumb.jpg thumb.png
+
+      - name: Package branch 229
+        run: |
+          cd src-229
+          zip -r ../beraths-blessing-point-balance-229.zip design manifest.json README.md steam-thumb.jpg thumb.png
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ inputs.tag_name }}
+          name: ${{ inputs.release_name != '' && inputs.release_name || inputs.tag_name }}
+          target_commitish: '174'
+          draft: ${{ inputs.draft }}
+          prerelease: ${{ inputs.prerelease }}
+          files: |
+            beraths-blessing-point-balance-174.zip
+            beraths-blessing-point-balance-229.zip
+          generate_release_notes: true
