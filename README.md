@@ -71,4 +71,3 @@ Inspired by neuronek's [Base Game Achievements Give 999 Berath's Blessing Points
 ## Links
 
 - [Nexus Mods - Berath's Blessing: Point Balance](https://www.nexusmods.com/pillarsofeternity2/mods/792)
-- [GitHub Repository](https://github.com/froggologies/poe2-deadfire-beraths-blessing-point-balance)
