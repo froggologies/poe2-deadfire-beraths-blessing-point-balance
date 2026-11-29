@@ -12,7 +12,7 @@ Berath's Blessings require points earned by completing in-game achievements. How
 
 ### Current Configuration
 
-- **174 Points (Balanced):** Matches the total cost of all available blessings, allowing players to unlock everything by completing all achievements.
+- **339 Points (+3):** Adds 3 bonus point per achievement beyond the total cost of all available blessings, providing extra points for flexibility.
 
 ### Other Configurations
 
