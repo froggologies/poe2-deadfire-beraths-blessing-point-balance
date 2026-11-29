@@ -1,6 +1,6 @@
-# Berath's Blessing: Point Balance
+<h1 align="center">Berath's Blessing: Point Balance</h1>
 
-[![Nexus Mods](https://img.shields.io/badge/Nexus_Mods-Download-orange?logo=nexusmods)](https://www.nexusmods.com/pillarsofeternity2/mods/792)
+![Header](./nexus-header.png)
 
 ## Overview
 
@@ -70,4 +70,4 @@ Inspired by neuronek's [Base Game Achievements Give 999 Berath's Blessing Points
 
 ## Links
 
-- [Nexus Mods - Berath's Blessing: Point Balance](https://www.nexusmods.com/pillarsofeternity2/mods/792)
+[![Nexus Mods](https://img.shields.io/badge/Berath's%20Blessing%3A%20Point%20Balance-Nexus_Mods-orange?logo=nexusmods)](https://www.nexusmods.com/pillarsofeternity2/mods/792)
