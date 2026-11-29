@@ -6,13 +6,13 @@
   "Url": "https://www.nexusmods.com/pillarsofeternity2/mods/792",
   "SupportedGameVersion": {
     "Min": "4.0.0",
-    "Max": "5.0.0"
+    "Max": "5.1.0"
   },
   "Description": {
-    "en": "Modifies the Berath's Blessing points earned from achievements, ensuring the total available points reach 174—perfectly matching the cost of all blessings. The adjustments are based on Xbox Gamerscore, PlayStation Trophy values, and the difficulty of each achievement."
+    "en": "Rebalances achievement points to 174, matching total Berath's Blessing costs."
   },
   "ContentType": 0,
-  "SteamItemID": 3422238627,
+  "SteamItemID": 3847907791,
   "Author": "Froggologies",
   "DefaultVisibility": 2
 }
